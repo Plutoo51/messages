@@ -7,6 +7,10 @@
 
 **Muto Messages** (`muto_msgs`) provides ROS 2 message and service definitions for inter-component communication including stack manifests, actions, commands, and plugin interfaces.
 
+## Part of Eclipse Muto
+
+Eclipse Muto is an adaptive framework and runtime for managing ROS 2 software stacks on autonomous vehicles and edge devices. See the [main repository](https://github.com/eclipse-muto/muto) for full documentation.
+
 ## Messages
 
 ### PluginResponse
